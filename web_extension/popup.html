@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analyzer</title>
+    <script src="popup.js"></script>
+    <style>
+        body {
+            width: 300px;
+            font-family: Arial, sans-serif;
+            padding: 15px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        #result-container {
+            margin-top: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            min-height: 40px;
+        }
+        #result-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        .positive { color: #008000; }
+        .negative { color: #ff0000; }
+        .neutral { color: #888888; }
+    </style>
+</head>
+<body>
+<h3>IMDB Sentiment Analysis</h3>
+<button id="analyzeBtn">Analyze Selected Text</button>
+<div id="result-container">
+    <div id="result-title">Result:</div>
+    <div id="result" class="neutral">Select text on a webpage and click 'Analyze'!</div>
+</div>
+</body>
+</html>

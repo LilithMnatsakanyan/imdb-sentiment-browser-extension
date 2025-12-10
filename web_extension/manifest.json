@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "IMDB Sentiment Analyzer",
+  "version": "1.0",
+  "description": "Analyzes selected movie review text using a local NLP model.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
