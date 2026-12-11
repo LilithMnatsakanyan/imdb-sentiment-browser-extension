@@ -38,6 +38,10 @@ The bigram model is the one the API serves. Per-class results:
 | negative | 0.91 | 0.88 | 0.90 |
 | positive | 0.89 | 0.91 | 0.90 |
 
+Confusion matrix of the first (unigram) model on the test set:
+
+![Confusion matrix: 4,416 and 4,524 correct, 584 and 476 errors](assets/confusion_matrix_unigram_model.png)
+
 ## Run it
 
 ```bash
